@@ -1,0 +1,7 @@
+venv/
+data/
+*.pkl
+*.joblib
+mlruns/
+.env
+__pycache__/
