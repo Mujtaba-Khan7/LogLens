@@ -9,7 +9,7 @@ for c in table.columns:
         cols.append(c)
 
 # learn only what normal looks like
-normal_train = table[(table.split == "train") & (table.Label == "Normal")]
+normal_train = table[(table.split == "train")]
 model = IsolationForest(n_estimators=100, random_state=42 , contamination='auto')
 model.fit(normal_train[cols])
 
