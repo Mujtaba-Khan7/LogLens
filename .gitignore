@@ -5,3 +5,7 @@ data/
 mlruns/
 .env
 __pycache__/
+*.keras
+mlflow.db
+mlartifacts/
+mlruns/
