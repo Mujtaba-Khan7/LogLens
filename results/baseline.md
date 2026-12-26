@@ -1,7 +1,7 @@
 # Isolation Forest baseline
 
-- Threshold: 0.6063
-- Precision: 0.808
-- Recall: 0.597
-- F1: 0.687
-- Confusion matrix [[TN, FP], [FN, TP]]: [[83375, 359], [1018, 1508]]
+- Threshold: 0.4974
+- Precision: 0.061
+- Recall: 0.698
+- F1: 0.112
+- Confusion matrix [[TN, FP], [FN, TP]]: [[56648, 27086], [764, 1762]]
